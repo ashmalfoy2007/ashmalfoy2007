@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Anushka Bhatnagar 👋
 
-<!--
-**ashmalfoy2007/ashmalfoy2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Branch: Computer Science and Engineering
+- Year: First Year B.Tech
+- University: VIT Bhopal University
 
-Here are some ideas to get you started:
+## What I Hope to Learn
+I hope to learn programming, problem solving, project building, and how to use technology in a meaningful and practical way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Technology
+- Coding
+- Digital Creativity
+- Learning New Platforms
+
+## Pronouns
+SHE/HER
+
+## REGISTRATION NUMBER
+25BCE10312
